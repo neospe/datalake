@@ -5,8 +5,8 @@ scripts for MongoDB/gridFS.
 
 ## run
 
-- ```pip install pymongo gridfs tqdm```
-- ```./gridfs-sync.py```
+- `pip install pymongo gridfs tqdm`
+- `./gridfs-sync.py`
 
 ## good to know
 
